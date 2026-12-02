@@ -21,8 +21,8 @@
     {
       "name": "code-care-skills",
       "description": "Review, clean up and ship branches and whole projects: code-cleanup, branch-cleanup, branch-review, project-review and branch-ship.",
-      "version": "1.3.0",
-      "source": { "source": "github", "repo": "alex20-create/code-care-skills", "ref": "v1.3.0" },
+      "version": "1.4.0",
+      "source": { "source": "github", "repo": "alex20-create/code-care-skills", "ref": "v1.4.0" },
       "skills": ["./code-cleanup", "./branch-cleanup", "./branch-review", "./project-review", "./branch-ship"],
       "license": "MIT",
       "homepage": "https://github.com/alex20-create/code-care-skills",

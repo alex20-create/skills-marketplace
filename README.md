@@ -23,7 +23,7 @@ Installed skills are namespaced by plugin, for example `code-care-skills:branch-
 | Plugin | Skills | Release |
 |---|---|---|
 | [security-skills](https://github.com/alex20-create/security-skills) | vet-before-install, fork-keeper | v1.6.0 |
-| [code-care-skills](https://github.com/alex20-create/code-care-skills) | code-cleanup, branch-cleanup, branch-review, project-review, branch-ship | v1.3.0 |
+| [code-care-skills](https://github.com/alex20-create/code-care-skills) | code-cleanup, branch-cleanup, branch-review, project-review, branch-ship | v1.4.0 |
 | [session-routines](https://github.com/alex20-create/session-routines) | resume-project, skill-picker, plan-admin, wrap-up, project-director, session-weight | v1.12.0 |
 | [thinking-skills](https://github.com/alex20-create/thinking-skills) | aim-higher, skill-improver | v1.2.0 |
 | [obsidian-project-sync](https://github.com/alex20-create/obsidian-project-sync-skill) | obsidian-project-sync | v1.2.0 |
