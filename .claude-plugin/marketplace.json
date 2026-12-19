@@ -10,8 +10,8 @@
     {
       "name": "security-skills",
       "description": "Vet third-party code before trusting it (vet-before-install) and keep pinned, patched copies of third-party skills (fork-keeper).",
-      "version": "1.7.0",
-      "source": { "source": "github", "repo": "alex20-create/security-skills", "ref": "v1.7.0" },
+      "version": "1.8.0",
+      "source": { "source": "github", "repo": "alex20-create/security-skills", "ref": "v1.8.0" },
       "skills": ["./vet-before-install", "./fork-keeper"],
       "license": "MIT",
       "homepage": "https://github.com/alex20-create/security-skills",
